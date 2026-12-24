@@ -1,0 +1,45 @@
+# Unity 產生的快取、建置輸出與本機偏好
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Unity 與 IDE 產生的專案檔
+/.vs/
+/.idea/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.opendb
+/*.VC.db
+
+# 偵錯與本機暫存檔
+/sysinfo.txt
+/*.stackdump
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# 本機環境變數與簽章金鑰
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
